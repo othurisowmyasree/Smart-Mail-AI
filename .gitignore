@@ -1,0 +1,17 @@
+# Python
+backend/__pycache__/
+*.pyc
+
+# Secrets
+backend/.env
+backend/token.json
+backend/credentials.json
+
+# Virtual Environment
+.venv/
+
+# Node Modules
+frontend/node_modules/
+
+# Vite Build
+frontend/dist/
