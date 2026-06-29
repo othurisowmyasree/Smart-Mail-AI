@@ -1,4 +1,3 @@
-<img width="192" height="148" alt="image" src="https://github.com/user-attachments/assets/cfbe8f70-e51b-4a1e-9f3c-9c079e365e2b" />📧 SmartMail AI
 
 > Intelligent Email Understanding, Security & Accessibility Platform powered by Gemini AI.
 
